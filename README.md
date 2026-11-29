@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/asdjiaju/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/asdjiaju/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
 # news-image-20261128 — The Daily World: Saturday 28 November 2026
 
